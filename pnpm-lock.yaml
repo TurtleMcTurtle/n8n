@@ -195,7 +195,7 @@ overrides:
   typescript: 5.9.2
   vue-tsc: ^2.2.8
   google-gax: ^4.3.7
-  ws: '>=8.23.0'
+  ws: '>=8.17.1'
   brace-expansion@1: 1.1.12
   brace-expansion@2: 2.0.2
   date-fns: 2.30.0
@@ -1349,7 +1349,7 @@ importers:
         specifier: 'catalog:'
         version: 3.3.8
       ws:
-        specifier: '>=8.23.0'
+        specifier: '>=8.17.1'
         version: 8.23.1
     devDependencies:
       '@n8n/typescript-config':
@@ -1598,8 +1598,8 @@ importers:
         specifier: 'catalog:'
         version: 3.3.8
       nodemailer:
-        specifier: 6.9.9
-        version: 6.9.9
+        specifier: 10.1.4
+        version: 10.1.4
       oauth-1.0a:
         specifier: 2.2.6
         version: 2.2.6
@@ -1679,7 +1679,7 @@ importers:
         specifier: 13.7.0
         version: 13.7.0
       ws:
-        specifier: '>=8.23.0'
+        specifier: '>=8.17.1'
         version: 8.23.1
       xml2js:
         specifier: 'catalog:'
@@ -2943,8 +2943,8 @@ importers:
         specifier: 13.2.0
         version: 13.2.0
       nodemailer:
-        specifier: 6.9.9
-        version: 6.9.9
+        specifier: 10.1.4
+        version: 10.1.4
       otpauth:
         specifier: 9.1.1
         version: 9.1.1
@@ -5419,7 +5419,7 @@ packages:
       weaviate-client: ^3.5.2
       web-auth-library: ^1.0.3
       word-extractor: '*'
-      ws: '>=8.23.0'
+      ws: '>=8.17.1'
       youtubei.js: '*'
     peerDependenciesMeta:
       '@arcjet/redact':
@@ -13587,6 +13587,10 @@ packages:
     resolution: {integrity: sha512-X75ZN8DCLftGM5iKwoYLA3rjnrAEs97MkzvSd4q2746Tgpg8b8XWiBGiBG4ZpgcAqBgtgPHTiAc8ZMCvZuikDw==}
     engines: {node: '>=10'}
 
+  nodemailer@10.1.4:
+    resolution: {integrity: sha512-EsMnOR2oRv4LGnWvHgcVYkkQ4O2j8KO4WTw6l+PHR4sOXo8SAgIraxtEnGDmotjbhv0hDsu3IuDIFZm8iXwO4A==}
+    engines: {node: '>=20.0.0'}
+
   nodemailer@6.9.9:
     resolution: {integrity: sha512-dexTll8zqQoVJEZPwQAKzxxtFn0qTnjdQTchoU6Re9BUUGBJiOy3YMn/0ShTW6J5M0dfQ1NeDeRTTl4oIWgQMA==}
     engines: {node: '>=6.0.0'}
@@ -13781,7 +13785,7 @@ packages:
     resolution: {integrity: sha512-xqzHHQch5Tws5PcKR2xsZGX9xtch+JQFz5zb14dGqlshmmDAFBFEWmeIpf7wVqWV+w7Emj7jRgkNJakyKE0tYQ==}
     hasBin: true
     peerDependencies:
-      ws: '>=8.23.0'
+      ws: '>=8.17.1'
       zod: ^3.23.8
     peerDependenciesMeta:
       ws:
@@ -16636,8 +16640,8 @@ packages:
   vue-component-type-helpers@2.2.12:
     resolution: {integrity: sha512-YbGqHZ5/eW4SnkPNR44mKVc6ZKQoRs/Rux1sxC6rdwXb4qpbOSYfDr9DsTHolOTGmIKgM9j141mZbBeg05R1pw==}
 
-  vue-component-type-helpers@3.3.14:
-    resolution: {integrity: sha512-Pq3+OnbCiPCHk0R7KSZrx+j/XXaUn2kSQ1epxq60w8CPbByLjC1EJgV51n4WY851sTXUVzsNMuitywdkdVyKjA==}
+  vue-component-type-helpers@3.4.0:
+    resolution: {integrity: sha512-fhLDKk6EdiN0xDr8XBsA2ttK/hNjAGy7J7evAWF68/eWqDhYDuoqdnt3hZd6CCG7LWMfqElW2F3Qoqi7ZwAwyQ==}
 
   vue-demi@0.14.10:
     resolution: {integrity: sha512-nMZBOwuzabUO0nLgIcc6rycZEebF6eeUfaiQx9+WSk8e29IbLvPU9feI6tqW4kTo3hvoYAJkMh8n8D0fuISphg==}
@@ -22372,7 +22376,7 @@ snapshots:
       ts-dedent: 2.2.0
       type-fest: 2.19.0
       vue: 3.5.13(typescript@5.9.2)
-      vue-component-type-helpers: 3.3.14
+      vue-component-type-helpers: 3.4.0
 
   '@stylistic/eslint-plugin@5.0.0(eslint@9.29.0(jiti@1.21.7))':
     dependencies:
@@ -30251,6 +30255,8 @@ snapshots:
       util: 0.12.5
       vm-browserify: 1.1.2
 
+  nodemailer@10.1.4: {}
+
   nodemailer@6.9.9: {}
 
   nodemon@3.0.1:
@@ -33825,7 +33831,7 @@ snapshots:
 
   vue-component-type-helpers@2.2.12: {}
 
-  vue-component-type-helpers@3.3.14: {}
+  vue-component-type-helpers@3.4.0: {}
 
   vue-demi@0.14.10(vue@3.5.13(typescript@5.9.2)):
     dependencies:
