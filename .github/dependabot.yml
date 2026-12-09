@@ -1,0 +1,87 @@
+# Dependabot version updates.
+# Minor/patch bumps are grouped into one PR per ecosystem+directory per week;
+# major bumps arrive as individual PRs so they can be tested on their own.
+# Security updates are not affected by these groups and open separately.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 10
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      github-actions-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 10
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      npm-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  - package-ecosystem: "pip"
+    directory: "/packages/@n8n/task-runner-python"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 10
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      pip-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  - package-ecosystem: "docker"
+    directories:
+      - "/.devcontainer"
+      - "/docker/images/n8n"
+      - "/docker/images/n8n-base"
+      - "/packages/@n8n/benchmark"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 10
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      docker-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  - package-ecosystem: "docker-compose"
+    directories:
+      - "/.devcontainer"
+      - "/.github"
+      - "/packages/@n8n/benchmark/scripts/n8n-setups/postgres"
+      - "/packages/@n8n/benchmark/scripts/n8n-setups/scaling-multi-main"
+      - "/packages/@n8n/benchmark/scripts/n8n-setups/scaling-single-main"
+      - "/packages/@n8n/benchmark/scripts/n8n-setups/scaling-single-main-without-insights"
+      - "/packages/@n8n/benchmark/scripts/n8n-setups/sqlite"
+      - "/packages/@n8n/benchmark/scripts/n8n-setups/sqlite-legacy"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 10
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      docker-compose-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
