@@ -153,7 +153,7 @@
     "@chat-adapter/telegram": "catalog:",
     "@chat-adapter/whatsapp": "catalog:",
     "@google-cloud/secret-manager": "7.0.0",
-    "@grpc/grpc-js": "^1.14.3",
+    "@grpc/grpc-js": "^1.14.6",
     "@iconify-json/lucide": "catalog:",
     "@joplin/turndown-plugin-gfm": "catalog:",
     "@langchain/core": "catalog:",
